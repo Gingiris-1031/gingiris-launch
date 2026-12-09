@@ -110,4 +110,4 @@ clawhub install gingiris-launch
 - 💬 Consulting: [@Iris_carrot on Telegram](https://t.me/Iris_carrot)
 - 🛒 Premium (templates + case studies): [Get on Gumroad](https://gingiris.gumroad.com/l/nxkifd)
 - 📦 Full Bundle ($249): [All 5 Playbooks](https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle)
-- 📚 40+ Free Playbooks: [gingiris.tools/skills](https://gingiris.tools/skills/)
+- 📚 40+ Free Playbooks: [tools.gingiris.com/skills](https://tools.gingiris.com/skills/)
