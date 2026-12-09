@@ -26,13 +26,21 @@ size_categories:
 - n<1K
 ---
 
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/product-hunt-launch/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-launch"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-launch` · Free tool: [PH maker comment generator](https://tools.gingiris.com/tools/ph-comment-generator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-launch) · [Skill page](https://tools.gingiris.com/skills/product-hunt-launch/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-launch) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 # 🚀 Gingiris AI Product Global Launch Playbook
 
-> **Battle-tested launch strategies from 30+ Product Hunt #1 wins — including Manus, Devin, and AFFiNE (60k GitHub stars).** Built by Iris (生姜iris), Forbes Asia 30 Under 30, former cofounder & COO of AFFiNE.
+> **Battle-tested launch strategies from 30+ Product Hunt #1 wins — including Manus, Devin, and AFFiNE (0→33K GitHub stars).** Built by Iris (生姜iris), Forbes Asia 30 Under 30, former cofounder & COO of AFFiNE.
 
 **[English](#english) | [中文](#中文版) | [日本語](#日本語) | [한국어](#한국어)**
 
-> 📌 **This is a read-only distribution mirror.** The canonical source is **[gingiris-skills/skills/gingiris-launch](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-launch)** inside the Gingiris skills monorepo. Landing page: [gingiris.tools](https://gingiris.tools)
+> 📌 **This is a read-only distribution mirror.** The canonical source is **[gingiris-skills/skills/gingiris-launch](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-launch)** inside the Gingiris skills monorepo. Landing page: [tools.gingiris.com](https://tools.gingiris.com)
 
 ## 📦 Install
 
@@ -57,7 +65,7 @@ Unlike generic marketing templates, this playbook is built from **real launch ca
 | Metric | Result |
 |:---|:---|
 | Product Hunt #1 launches coached | 30+ |
-| AFFiNE GitHub stars driven | 60,000+ |
+| AFFiNE GitHub stars driven | 0 → 33K (80K+ today) |
 | GitHub Trending appearances | 28 times in 5 months |
 | AI startups consulted on launch | 150+ |
 | Typical launch-day upvote rate uplift | 3-5x vs. uncoordinated launch |
@@ -119,7 +127,7 @@ A: That's exactly what this playbook addresses. The KOL outreach and hunter coor
 | 指标 | 成果 |
 |:---|:---|
 | Product Hunt 日冠辅导 | 30+ 次 |
-| AFFiNE GitHub Star 增长 | 60,000+ |
+| AFFiNE GitHub Star 增长 | 0 → 33K (80K+ today) |
 | GitHub Trending 上榜 | 5 个月内 28 次 |
 | AI 创业公司发布咨询 | 150+ |
 
@@ -140,7 +148,7 @@ A: That's exactly what this playbook addresses. The KOL outreach and hunter coor
 
 ### これは何ですか？
 
-**Gingiris AI製品グローバルローンチプレイブック** — プロダクトローンチの全行程をカバーする実践ガイド。Product Hunt 30回以上の1位獲得経験から構築。Manus、Devin、AFFiNE（60k GitHub stars）などの実際のキャンペーンに基づく。
+**Gingiris AI製品グローバルローンチプレイブック** — プロダクトローンチの全行程をカバーする実践ガイド。Product Hunt 30回以上の1位獲得経験から構築。Manus、Devin、AFFiNE（0→33K GitHub stars）などの実際のキャンペーンに基づく。
 
 **主な内容**: プリローンチチェックリスト、Product Hunt当日の運営、KOLアウトリーチテンプレート、Reddit/HNシーディング、UGC成長ループ、ローンチ後の維持戦略。
 
@@ -150,7 +158,7 @@ A: That's exactly what this playbook addresses. The KOL outreach and hunter coor
 
 ### 이게 무엇인가요?
 
-**Gingiris AI 제품 글로벌 런칭 플레이북** — Product Hunt 30회 이상 1위 달성 경험으로 구축된 실전 가이드. Manus, Devin, AFFiNE(60k GitHub 스타) 등 실제 캠페인 기반.
+**Gingiris AI 제품 글로벌 런칭 플레이북** — Product Hunt 30회 이상 1위 달성 경험으로 구축된 실전 가이드. Manus, Devin, AFFiNE(0→33K GitHub 스타) 등 실제 캠페인 기반.
 
 **주요 내용**: 런칭 전 체크리스트, Product Hunt 당일 운영, KOL 아웃리치 템플릿, Reddit/HN 시딩, UGC 성장 루프, 런칭 후 유지 전략.
 
@@ -158,12 +166,12 @@ A: That's exactly what this playbook addresses. The KOL outreach and hunter coor
 
 ## About the Author
 
-**Iris (生姜iris)** — Former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised, 60k+ GitHub stars). Forbes Asia 30 Under 30. Coached 150+ AI startups on global go-to-market strategy. Based across Shanghai, Singapore, and remote.
+**Iris (生姜iris)** — Former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised, 0→33K GitHub stars during Iris's tenure). Forbes Asia 30 Under 30. Coached 150+ AI startups on global go-to-market strategy. Based across Shanghai, Singapore, and remote.
 
-- Website: [gingiris.tools](https://gingiris.tools)
+- Website: [tools.gingiris.com](https://tools.gingiris.com)
 - Twitter/X: [@WeiYipei](https://x.com/WeiYipei)
 - Telegram: [@Iris_carrot](https://t.me/Iris_carrot)
-- Blog: [gingiris.tools](https://gingiris.tools/)
+- Blog: [tools.gingiris.com](https://tools.gingiris.com/)
 
 ---
 
@@ -180,7 +188,7 @@ A: That's exactly what this playbook addresses. The KOL outreach and hunter coor
 | **gingiris-skills** | 🛠️ Full toolkit: 12 Claude Code skills bundled | [Gingiris/gingiris-skills](https://huggingface.co/datasets/Gingiris/gingiris-skills) |
 | **growth-tools** | 📚 Blog & tools hub | [Gingiris/growth-tools](https://huggingface.co/datasets/Gingiris/growth-tools) |
 
-All playbooks live at [gingiris.tools](https://gingiris.tools) and [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
+All playbooks live at [tools.gingiris.com](https://tools.gingiris.com) and [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
 
 ---
 
